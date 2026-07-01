@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0093/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿彌陀經要解
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T37/T37n1762.xml
+    old_id: T37n1762
+hash: sha256:5d616f0f0a1cb9c0bc41c6d301f65fe7bdda96df171987aafada3748d64ada19

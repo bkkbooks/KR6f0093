@@ -1,0 +1,55 @@
+canonical_identifier: bkk:krp/KR6f0093/v1
+canonical_location: https://kanripo.org/bkk/KR6f0093/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 阿彌陀經要解
+  identifiers:
+    alt_id:
+    - T37n1762
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T37/T37n1762.xml
+    old_id: T37n1762
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0093_000.yaml, hash: 'sha256:5d616f0f0a1cb9c0bc41c6d301f65fe7bdda96df171987aafada3748d64ada19'}
+  - {seq: 1, filename: KR6f0093_001.yaml, hash: 'sha256:370b0a53dad18a57a7add99e279c5bdf9426b81a5b9b23c3d693be5e397c2d59'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6f0093_001.markers.yaml, hash: 'sha256:736a804e0ac24bcc3f635d43e7987ae6d02614ab4394dd511d0227084a2b7729'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0093_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 15992
+  label: 佛說阿彌陀經要解
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6f0093_T_001-mulu-1
+    span:
+    - body
+    - 15320
+    - 15320
+  label: 跋語
+  type: mulu
+  level: 1
+hash: sha256:978b8c2400a58a7494b7e72325ae84332185f61f6f0de2ab41fea69dbbfddde1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
