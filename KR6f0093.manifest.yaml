@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0093_000.yaml, hash: 'sha256:5d616f0f0a1cb9c0bc41c6d301f65fe7bdda96df171987aafada3748d64ada19'}
-  - {seq: 1, filename: KR6f0093_001.yaml, hash: 'sha256:370b0a53dad18a57a7add99e279c5bdf9426b81a5b9b23c3d693be5e397c2d59'}
+  - {seq: 1, filename: KR6f0093_001.yaml, hash: 'sha256:bb13c6a5c312374bb29b7fb91efd023edf91967a4e9e442c6a8e569e53894fec'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6f0093_001.markers.yaml, hash: 'sha256:736a804e0ac24bcc3f635d43e7987ae6d02614ab4394dd511d0227084a2b7729'}
+  - {seq: 0, role: markers, filename: assets/KR6f0093_000.markers.yaml, hash: 'sha256:b8b43dded481d41002e3752f161ab39fec2e8154d2fec327a9ab62ad23f4c192'}
+  - {seq: 1, role: markers, filename: assets/KR6f0093_001.markers.yaml, hash: 'sha256:be19a44b56e9bb366680b2cd57a6ddbb04f9ede7c8c4301e64af4deb2e4756d5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,7 +50,4 @@ table_of_contents:
   label: 跋語
   type: mulu
   level: 1
-hash: sha256:978b8c2400a58a7494b7e72325ae84332185f61f6f0de2ab41fea69dbbfddde1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1de971c87145088d6afed54e65d0c5697d19f27569418fa9571a488043916e82
